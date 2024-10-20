@@ -1,6 +1,6 @@
 ## Using BBS-FW
 [Configuration Tool](https://github.com/danielnilsson9/bbshd-fw/wiki/Configuration-Tool)  
-[Flashing the Firmware](https://github.com/danielnilsson9/bbshd-fw/wiki/Flashing-the-Firmware)  
+[Flashing Firmware(BBS02/BBSHD)](https://github.com/danielnilsson9/bbshd-fw/wiki/Flashing-the-Firmware)  
 [Upgrading Firmware Version](https://github.com/danielnilsson9/bbs-fw/wiki/Upgrading-Firmware-Version)
 
 ## Build from Source

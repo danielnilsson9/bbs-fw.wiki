@@ -1,6 +1,6 @@
 ## Using BBS-FW
 [Configuration Tool](https://github.com/danielnilsson9/bbshd-fw/wiki/Configuration-Tool)  
-[Flash Firmware (BBS02/BBSHD)](https://github.com/danielnilsson9/bbs-fw/wiki/Flash-Firmware-(BBS02-BBSHD))  
+[Flash Firmware (BBS02 & BBSHD)](https://github.com/danielnilsson9/bbs-fw/wiki/Flash-Firmware-(BBS02-&-BBSHD))  
 [Upgrading Firmware Version](https://github.com/danielnilsson9/bbs-fw/wiki/Upgrading-Firmware-Version)
 
 ## Build from Source

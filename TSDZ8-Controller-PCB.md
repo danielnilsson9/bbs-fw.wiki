@@ -35,5 +35,8 @@ P0.15 |       |                        |
 P1.0  | IN    | Hall W                 |
 P1.1  | IN    | Hall U                 |
 P1.2  | IN    | Hall V                 |
+P1.3  |       |                        |
+P1.4  |       |                        |
+P1.5  | OUT   | Light                  |
 P2.5  | ADC   | Throttle               |
 

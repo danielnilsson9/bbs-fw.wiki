@@ -1,9 +1,16 @@
 wip
 
 ## Hardware
-**MCU:** Infineon XMC1302-T038X0064  
-**Gate Drivers**: Infineon IRS2005
 
+ICs
+Function        |    Model
+----------------|------------------------------
+MCU             | Infineon XMC1302-T038X0064
+Gate Driver     | Infineon IRS2005
+MOSFET          | BLP023N10
+SMPS 5V         | XL7005
+OPAMP (V sense) | LM358
+OPAMP (I sense) | MCP602
 
 ### Infineon XMC1302
 

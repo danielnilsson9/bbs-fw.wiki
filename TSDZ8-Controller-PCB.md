@@ -1,7 +1,7 @@
 wip
 
 ## Hardware
-**MCU:** Infineon XMC1302-T038X0064
+**MCU:** Infineon XMC1302-T038X0064  
 **Gate Drivers**: Infineon IRS2005
 
 

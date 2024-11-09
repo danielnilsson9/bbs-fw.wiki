@@ -3,14 +3,14 @@ wip
 ## Hardware
 
 ICs
-Function        |    Model
-----------------|------------------------------
-MCU             | Infineon XMC1302-T038X0064
-Gate Driver     | Infineon IRS2005
-MOSFET          | BLP023N10
-SMPS 5V         | XL7005
-OPAMP (V sense) | LM358
-OPAMP (I sense) | MCP602
+Function          |    Model
+------------------|------------------------------
+MCU               | Infineon XMC1302-T038X0064
+Gate Driver       | Infineon IRS2005
+MOSFET            | BLP023N10
+SMPS 5V           | XL7005
+OPAMP (I/V sense) | MCP602
+OPAMP (Torque)    | LM358
 
 ### Infineon XMC1302
 

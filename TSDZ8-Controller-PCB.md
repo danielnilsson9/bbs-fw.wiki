@@ -21,7 +21,7 @@ P0.1  | PWM   | Phase V LS             |
 P0.2  | PWM   | Phase W HS             |
 P0.3  | PWM   | Phase W LS             |
 P0.4  | IN    | Road Speed             |
-P0.5  | IN    | PAS A                  |
+P0.5  | IN    | PAS 1                  |
 P0.6  | UART  | TX                     |
 P0.7  | UART  | RX                     |
 P0.8  | PWM   | Phase U HS             |
@@ -29,7 +29,7 @@ P0.9  | PWM   | Phase U LS             |
 P0.10 | IN    | Brake                  |
 P0.11 |       |                        |
 P0.12 |       |                        |
-P0.13 |       | PAS B                  |
+P0.13 |       | PAS 2                  |
 P0.14 |       |                        |
 P0.15 |       |                        |
 P1.0  | IN    | Hall W                 |

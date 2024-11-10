@@ -43,13 +43,13 @@ P2.5  | ADC   | Throttle                 |
 ## Notes
 
 ### LM358
-Input voltage: 5V
+VIN: 5V
 
 ### OP1  
-Configured as voltage follower on voltage divider 5V/2.
+Configured as voltage follower on voltage divider VIN/2.
 Output connected to IN+ pins on MCP602 creating
 a 5V/2 offset (2.436V on my board...)
 
 
 ### Torque Sensor Excitation
-50kHZ, 5Vpp at offset 10V.
+50kHz, 5Vpp at 10V offset

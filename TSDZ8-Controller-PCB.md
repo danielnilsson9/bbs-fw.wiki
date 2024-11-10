@@ -35,8 +35,21 @@ P0.15 |       |                          |
 P1.0  | IN    | Hall W                   |
 P1.1  | IN    | Hall U                   |
 P1.2  | IN    | Hall V                   |
-P1.3  | PWM   | Torque Sensor Excitation |     |
+P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.5  | ADC   | Throttle                 |
 
+**Notes:**
+
+LM358:
+Input voltage: 5V
+
+OP1:
+Configured as voltage follower on voltage divider 5V/2.
+Output connected to IN+ pins on MCP602 creating
+a 5V/2 offset (2.436V on my board...)
+
+
+Torque Sensor Excitation:
+50kHZ, 5Vpp at offset 10V.

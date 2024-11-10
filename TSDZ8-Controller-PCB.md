@@ -2,7 +2,7 @@
 
 ## Hardware
 
-ICs
+### ICs
 Function          |    Model
 ------------------|------------------------------
 MCU               | Infineon XMC1302-T038X0064

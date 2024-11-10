@@ -46,8 +46,8 @@ P2.5  | ADC   | Throttle                 |
 VIN: 5V
 
 **OP1**  
-Configured as voltage follower on voltage divider VIN/2.
-Output connected to IN+ pins on MCP602 creating
+Configured as voltage follower on voltage divider VIN/2.  
+Output connected to IN+ pins on MCP602 creating  
 a 5V/2 offset (2.436V on my board...)
 
 

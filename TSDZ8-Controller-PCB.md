@@ -1,4 +1,4 @@
-wip
+# TSDZ8 Controller PCB
 
 ## Hardware
 
@@ -40,16 +40,16 @@ P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.5  | ADC   | Throttle                 |
 
-**Notes:**
+## Notes
 
-LM358:  
+### LM358
 Input voltage: 5V
 
-OP1:  
+### OP1  
 Configured as voltage follower on voltage divider 5V/2.
 Output connected to IN+ pins on MCP602 creating
 a 5V/2 offset (2.436V on my board...)
 
 
-Torque Sensor Excitation:  
+### Torque Sensor Excitation
 50kHZ, 5Vpp at offset 10V.

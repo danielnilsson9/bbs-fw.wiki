@@ -45,7 +45,7 @@ P2.5  | ADC   | Throttle                 |
 ### LM358
 VIN: 5V
 
-**OP1** 
+**OP1**  
 Configured as voltage follower on voltage divider VIN/2.
 Output connected to IN+ pins on MCP602 creating
 a 5V/2 offset (2.436V on my board...)

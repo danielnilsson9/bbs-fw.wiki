@@ -51,7 +51,7 @@ Configured as voltage follower on voltage divider VIN/2.
 Output connected to IN+ pins on MCP602 creating  
 a 5V/2 offset (2.436V on my board...)
 
-**OP2**
+**OP2**  
 Torque sensor reading. Output connected to ADC P2.2.
 
 

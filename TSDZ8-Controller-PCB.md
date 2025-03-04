@@ -41,7 +41,7 @@ P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.2  | ADC   | Torque Sensor            |
 P2.3  | ADC   | Voltage Ref              |
-P2.4  | ADC   | Voltage Sense            |
+P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k
 P2.5  | ADC   | Throttle                 |
 P2.8  | ADC   | ?                        | MCP602 U6 (B) 
 P2.9  | ADC   | ?                        | MCP602 U6 (A)

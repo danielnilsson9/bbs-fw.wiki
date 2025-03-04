@@ -11,10 +11,11 @@ MOSFET            | BLP023N10
 SMPS 5V           | XL7005
 OPAMP (I/V sense) | MCP602
 OPAMP (Torque)    | LM358
+Voltage Ref       | TL431C
 
 ### Infineon XMC1302
 
-PIN   | Type  | Function               | Comment
+PIN   | Type  | Function                 | Comment
 ------| ----- | -------------------------| --------------------
 P0.0  | PWM   | Phase V HS               | 
 P0.1  | PWM   | Phase V LS               |
@@ -39,6 +40,7 @@ P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.2  | ADC   | Torque Sensor            |
+P2.3  | ADC   | Voltage Ref, 2.495V      |
 P2.5  | ADC   | Throttle                 |
 
 ## Notes
@@ -57,3 +59,6 @@ Torque sensor reading. Output connected to ADC P2.2.
 
 ### Torque Sensor Excitation
 50kHz, 5Vpp at 10V offset
+
+### TL431C
+Voltage reference. Typical 2.495V.

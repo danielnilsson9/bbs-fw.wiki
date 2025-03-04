@@ -44,9 +44,9 @@ P2.3  | ADC   | Voltage Ref              |
 P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k
 P2.5  | ADC   | Throttle                 |
 P2.8  | ADC   | ?                        | MCP602 U6 (B) 
-P2.9  | ADC   | ?                        | MCP602 U6 (A)
-P2.10 | ADC   | ?                        | MCP602 U7 (B)
-P2.11 | ADC   | ?                        | MCP602 U7 (A)
+P2.9  | ADC   | Current Sense ?          | MCP602 U6 (A)
+P2.10 | ADC   | Current Sense ?          | MCP602 U7 (B)
+P2.11 | ADC   | Current Sense ?          | MCP602 U7 (A)
 
 ## Notes
 

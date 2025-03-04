@@ -38,6 +38,7 @@ P1.2  | IN    | Hall V                   |
 P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
+P2.2  | ADC   | Torque Sensor            |
 P2.5  | ADC   | Throttle                 |
 
 ## Notes
@@ -49,6 +50,9 @@ VIN: 5V
 Configured as voltage follower on voltage divider VIN/2.  
 Output connected to IN+ pins on MCP602 creating  
 a 5V/2 offset (2.436V on my board...)
+
+**OP2**
+Torque sensor reading. Output connected to ADC P2.2.
 
 
 ### Torque Sensor Excitation

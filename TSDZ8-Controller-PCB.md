@@ -42,6 +42,7 @@ P1.5  | OUT   | Light                    |
 P2.2  | ADC   | Torque Sensor            |
 P2.3  | ADC   | Voltage Ref              |
 P2.5  | ADC   | Throttle                 |
+P2.9  | ADC   | ?                        | MCP602 U7 (A)
 
 ## Notes
 

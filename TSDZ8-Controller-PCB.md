@@ -40,7 +40,7 @@ P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.2  | ADC   | Torque Sensor            |
-P2.3  | ADC   | Voltage Ref, 2.495V      |
+P2.3  | ADC   | Voltage Ref              |
 P2.5  | ADC   | Throttle                 |
 
 ## Notes

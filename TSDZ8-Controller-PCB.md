@@ -47,10 +47,10 @@ P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k, Vadc = Vbat * 20
 P2.5  | ADC   | Throttle                 |
 P2.6  |       |                          |
 P2.7  |       |                          |
-P2.8  | ADC   | Current Sense Battery    | MCP602 U6 (B), Rf = 10k, Rg = 1k, Gain = 10
-P2.9  | ADC   | Current Sense C          | MCP602 U6 (A), Rf = 10k, Rg = 1k, Gain = 10
-P2.10 | ADC   | Current Sense B          | MCP602 U7 (B), Rf = 10k, Rg = 1k, Gain = 10
-P2.11 | ADC   | Current Sense A          | MCP602 U7 (A), Rf = 10k, Rg = 1k, Gain = 10
+P2.8  | ADC   | Current Sense Battery    | MCP602 U6 (B), Integrating, Offset = 0V, Gain = 10
+P2.9  | ADC   | Current Sense C          | MCP602 U6 (A), Differential, Offset = 2.5V, Gain = 10
+P2.10 | ADC   | Current Sense B          | MCP602 U7 (B), Differential, Offset = 2.5V, Gain = 10
+P2.11 | ADC   | Current Sense A          | MCP602 U7 (A), Differential, Offset = 2.5V, Gain = 10
 
 ## Notes
 

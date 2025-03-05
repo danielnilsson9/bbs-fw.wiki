@@ -39,10 +39,14 @@ P1.2  | IN    | Hall C                   | Green
 P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
+P2.0  |       |                          |
+P2.1  |       |                          |
 P2.2  | ADC   | Torque Sensor            | LM358 (2)
 P2.3  | ADC   | Voltage Ref              | TL431, Typical 2.495V.
 P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k, Vadc = Vbat * 20k / (330k + 20k)
 P2.5  | ADC   | Throttle                 |
+P2.6  |       |                          |
+P2.7  |       |                          |
 P2.8  | ADC   | Current Sense Battery    | MCP602 U6 (B), Rf = 10k, Rg = 1k, Gain = 10
 P2.9  | ADC   | Current Sense C          | MCP602 U6 (A), Rf = 10k, Rg = 1k, Gain = 10
 P2.10 | ADC   | Current Sense B          | MCP602 U7 (B), Rf = 10k, Rg = 1k, Gain = 10

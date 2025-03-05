@@ -38,7 +38,7 @@ P1.1  | IN    | Hall B                   | Yellow? Mismatching wire colors
 P1.2  | IN    | Hall C                   | Green
 P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
-P1.5  | OUT   | Light                    |
+P1.5  | OUT   | Lights                    |
 P2.0  |       |                          |
 P2.1  |       |                          |
 P2.2  | ADC   | Torque Sensor            | LM358 (2)

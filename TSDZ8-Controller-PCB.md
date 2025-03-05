@@ -40,7 +40,7 @@ P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
 P2.2  | ADC   | Torque Sensor            |
-P2.3  | ADC   | Voltage Ref              |
+P2.3  | ADC   | Voltage Ref              | TL431, Typical 2.495V.
 P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k, Vadc = Vbat * 20k / (330k + 20k)
 P2.5  | ADC   | Throttle                 |
 P2.8  | ADC   | Current Sense Battery    | MCP602 U6 (B), Rf = 10k, Rg = 1k, Gain = 10
@@ -64,6 +64,3 @@ Torque sensor reading. Output connected to ADC P2.2.
 
 ### Torque Sensor Excitation
 50kHz, 5Vpp at 10V offset
-
-### TL431C
-Voltage reference. Typical 2.495V.

@@ -39,7 +39,7 @@ P1.2  | IN    | Hall C                   | Green
 P1.3  | PWM   | Torque Sensor Excitation |
 P1.4  |       |                          |
 P1.5  | OUT   | Light                    |
-P2.2  | ADC   | Torque Sensor            |
+P2.2  | ADC   | Torque Sensor            | LM358 (2)
 P2.3  | ADC   | Voltage Ref              | TL431, Typical 2.495V.
 P2.4  | ADC   | Voltage Sense            | R1 = 330k, R2 = 20k, Vadc = Vbat * 20k / (330k + 20k)
 P2.5  | ADC   | Throttle                 |
@@ -55,7 +55,7 @@ VIN: 5V
 
 **OP1**  
 Configured as voltage follower on voltage divider VIN/2.  
-Output connected to IN+ pins on MCP602 creating  
+Output connected to IN+ pins on **MCP602** creating  
 a 5V/2 offset (2.436V on my board...)
 
 **OP2**  

@@ -17,8 +17,8 @@ Voltage Ref       | TL431C
 
 PIN   | Type  | Function                 | Comment
 ------| ----- | -------------------------| --------------------
-P0.0  | PWM   | Phase C HS               | Green
-P0.1  | PWM   | Phase C LS               | Green
+P0.0  | PWM   | Phase C (U) HS           | Green
+P0.1  | PWM   | Phase C (U) LS           | Green
 P0.2  | PWM   | Phase B HS               | Blue
 P0.3  | PWM   | Phase B LS               | Blue
 P0.4  | IN    | Road Speed               |

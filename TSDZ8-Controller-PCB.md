@@ -17,16 +17,16 @@ Voltage Ref       | TL431C
 
 PIN   | Type  | Function                 | Comment
 ------| ----- | -------------------------| --------------------
-P0.0  | PWM   | Phase C (U) HS           | Green
-P0.1  | PWM   | Phase C (U) LS           | Green
-P0.2  | PWM   | Phase B HS               | Blue
-P0.3  | PWM   | Phase B LS               | Blue
+P0.0  | PWM   | Phase U (C) HS           | Green
+P0.1  | PWM   | Phase U (C) LS           | Green
+P0.2  | PWM   | Phase V (B) HS           | Blue
+P0.3  | PWM   | Phase V (B) LS           | Blue
 P0.4  | IN    | Road Speed               |
 P0.5  | IN    | PAS 1                    |
 P0.6  | UART  | TX                       |
 P0.7  | UART  | RX                       |
-P0.8  | PWM   | Phase A HS               | Yellow
-P0.9  | PWM   | Phase A LS               | Yellow
+P0.8  | PWM   | Phase W (A) HS           | Yellow
+P0.9  | PWM   | Phase W (A) LS           | Yellow
 P0.10 | IN    | Brake                    |
 P0.11 |       |                          |
 P0.12 |       |                          |
